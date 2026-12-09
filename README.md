@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=38&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=ROB+RUN+SPOOFER;SYSTEM+CONFIGURATION;ENVIRONMENT+MANAGEMENT" width="100%" alt="ROB RUN Spoofer · System configuration · Environment management" /></p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN Spoofer" /></a>
+  <a href="https://gitapp.shop/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN Spoofer" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -37,7 +37,7 @@ Consult the individual release for compatibility details. Review its supported o
 
 ## Package
 
-ROB RUN Spoofer is distributed as a password-protected archive. The [download page](https://gitapp.click/app/rob-run-spoofer) is the starting point for the package; consult the corresponding release information for documentation.
+ROB RUN Spoofer is distributed as a password-protected archive. The [download page](https://gitapp.shop/app/rob-run-spoofer) is the starting point for the package; consult the corresponding release information for documentation.
 
 ### Archive password
 
@@ -46,7 +46,7 @@ ROB RUN Spoofer is distributed as a password-protected archive. The [download pa
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN Spoofer" /></a>
+  <a href="https://gitapp.shop/app/rob-run-spoofer"><img src="https://img.shields.io/badge/Download-ROB%20RUN%20SPOOFER-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN Spoofer" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
